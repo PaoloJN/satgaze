@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://satgaze.com/satellite/25544">
-    <img src="docs/media/iss.webp" alt="The International Space Station selected over the Red Sea, with its orbit, ground track and footprint drawn on the globe, live figures and its next passes on the left, thousands of satellites coloured by height around the Earth, and the sortable satellite list on the right" width="820">
+    <img src="docs/media/iss.webp" alt="The whole Earth in the middle, wrapped in thousands of satellites coloured by height, with the International Space Station selected over Central Asia: its orbit, ground track and footprint on the globe, live figures and next passes on the left, and the sortable satellite list on the right" width="820">
   </a>
 </p>
 
